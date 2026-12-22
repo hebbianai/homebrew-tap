@@ -1,6 +1,6 @@
 cask "catchtype" do
-  version "0.3.0-beta.29"
-  sha256 "2e34297a85d9886b89f4bd1984d8427206056efce3d6e2317c9d9c0ad75063e8"
+  version "0.3.0-beta.31"
+  sha256 "07139951d8a9c56cadc7342af1e65912044cb317203733d2e766b7581a3f27bf"
 
   url "https://catchtype.com/download/Catchtype-#{version}.dmg"
   name "Catchtype"
