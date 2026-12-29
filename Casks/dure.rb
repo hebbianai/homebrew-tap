@@ -1,6 +1,6 @@
 cask "dure" do
-  version "0.3.96"
-  sha256 "a4d62dc24a1609d5dfd0d2cab9095b1f16f2db5f5c1140ed70098142f09bc8ba"
+  version "0.3.98"
+  sha256 "d717a660e42355737c087a4aee9e922bde6273b3b4d8614494798c4e2474b470"
 
   url "https://github.com/hebbianai/dure/releases/download/v#{version}/Dure_#{version}_aarch64.dmg"
   name "Dure"
